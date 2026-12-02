@@ -56,6 +56,7 @@ export default {
             'api::categoria-projeto.categoria-projeto.findOne',
             'api::post.post.find',
             'api::post.post.findOne',
+            'api::configurador-orcamento.configurador-orcamento.find',
           ];
           for (const action of actions) {
             const existing = await strapi.query('plugin::users-permissions.permission').findOne({

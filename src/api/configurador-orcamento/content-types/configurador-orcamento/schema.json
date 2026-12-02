@@ -1,0 +1,36 @@
+{
+  "kind": "singleType",
+  "collectionName": "configurador_orcamentos",
+  "info": {
+    "singularName": "configurador-orcamento",
+    "pluralName": "configurador-orcamentos",
+    "displayName": "Configurador de Orçamento",
+    "description": "Tabela de preços da Universal (tabela-universal.json) usada na página /orcamentos e WhatsApp que recebe os pedidos"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Tabela": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "files"
+      ]
+    },
+    "Whatsapp": {
+      "type": "string",
+      "default": "554533791891"
+    },
+    "Empresa": {
+      "type": "string",
+      "default": "Universal Office"
+    },
+    "Nota": {
+      "type": "text",
+      "default": "Valores unitários de tabela, sujeitos a alteração e confirmação no fechamento. Frete e montagem a combinar."
+    }
+  }
+}

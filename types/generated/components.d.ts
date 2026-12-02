@@ -265,12 +265,12 @@ export interface SecoesBannerPrincipal extends Struct.ComponentSchema {
   };
   attributes: {
     Desktop: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    link_botao: Schema.Attribute.String &
+      Schema.Attribute.DefaultTo<'/showroom'>;
     Mobile: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     Texto: Schema.Attribute.String;
     texto_botao: Schema.Attribute.String &
       Schema.Attribute.DefaultTo<'Visite nosso showroom em Toledo'>;
-    link_botao: Schema.Attribute.String &
-      Schema.Attribute.DefaultTo<'/showroom'>;
   };
 }
 

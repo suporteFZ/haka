@@ -9,6 +9,8 @@ const allowedMediaTypes = [
   'application/vnd.openxmlformats-officedocument.*',
   'text/plain',
   'text/csv',
+  // tabela-universal.json do configurador de orçamento
+  'application/json',
 ];
 
 const deniedExecutableTypes = [

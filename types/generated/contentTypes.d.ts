@@ -562,6 +562,42 @@ export interface ApiCategoriaCategoria extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiConfiguradorOrcamentoConfiguradorOrcamento
+  extends Struct.SingleTypeSchema {
+  collectionName: 'configurador_orcamentos';
+  info: {
+    description: 'Tabela de pre\u00E7os da Universal (tabela-universal.json) usada na p\u00E1gina /orcamentos e WhatsApp que recebe os pedidos';
+    displayName: 'Configurador de Or\u00E7amento';
+    pluralName: 'configurador-orcamentos';
+    singularName: 'configurador-orcamento';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    Empresa: Schema.Attribute.String &
+      Schema.Attribute.DefaultTo<'Universal Office'>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::configurador-orcamento.configurador-orcamento'
+    > &
+      Schema.Attribute.Private;
+    Nota: Schema.Attribute.Text &
+      Schema.Attribute.DefaultTo<'Valores unit\u00E1rios de tabela, sujeitos a altera\u00E7\u00E3o e confirma\u00E7\u00E3o no fechamento. Frete e montagem a combinar.'>;
+    publishedAt: Schema.Attribute.DateTime;
+    Tabela: Schema.Attribute.Media<'files'>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    Whatsapp: Schema.Attribute.String &
+      Schema.Attribute.DefaultTo<'554533791891'>;
+  };
+}
+
 export interface ApiFeedbackFeedback extends Struct.CollectionTypeSchema {
   collectionName: 'feedbacks';
   info: {
@@ -1499,6 +1535,7 @@ declare module '@strapi/strapi' {
       'admin::user': AdminUser;
       'api::categoria-projeto.categoria-projeto': ApiCategoriaProjetoCategoriaProjeto;
       'api::categoria.categoria': ApiCategoriaCategoria;
+      'api::configurador-orcamento.configurador-orcamento': ApiConfiguradorOrcamentoConfiguradorOrcamento;
       'api::feedback.feedback': ApiFeedbackFeedback;
       'api::garantia.garantia': ApiGarantiaGarantia;
       'api::global.global': ApiGlobalGlobal;
