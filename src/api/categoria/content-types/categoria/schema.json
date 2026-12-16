@@ -68,6 +68,11 @@
       "relation": "manyToMany",
       "target": "api::produto.produto",
       "inversedBy": "categorias"
+    },
+    "Produtos_destaque": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::produto.produto"
     }
   }
 }

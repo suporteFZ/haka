@@ -17,6 +17,11 @@
     "slug": {
       "type": "uid",
       "targetField": "Nome"
+    },
+    "Produtos_destaque": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::produto.produto"
     }
   }
 }
