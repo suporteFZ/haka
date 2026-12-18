@@ -73,6 +73,9 @@
       "type": "relation",
       "relation": "manyToMany",
       "target": "api::produto.produto"
+    },
+    "Link_personalizado": {
+      "type": "string"
     }
   }
 }
