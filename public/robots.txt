@@ -1,3 +1,6 @@
-# To prevent search engines from seeing the site altogether, uncomment the next two lines:
-# User-Agent: *
-# Disallow: /
+# Painel e API do Strapi (admin.hakacadeiras.com.br): nada aqui deve aparecer em buscadores.
+# O site público é https://hakacadeiras.com.br
+# /uploads/ fica liberado: o logo do site (dados estruturados) é servido daqui.
+User-Agent: *
+Allow: /uploads/
+Disallow: /
