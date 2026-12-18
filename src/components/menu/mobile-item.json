@@ -20,6 +20,14 @@
       "type": "component",
       "component": "menu.link",
       "repeatable": true
+    },
+    "Texto_link_final": {
+      "type": "string",
+      "description": "Texto do link no fim dos sublinks no menu do celular (ex.: \"Ver tudo\"). Vazio com link preenchido = \"Ver tudo\""
+    },
+    "Link_final": {
+      "type": "string",
+      "description": "Endereço do link no fim dos sublinks (ex.: /categoria). Vazio = sem link"
     }
   }
 }
