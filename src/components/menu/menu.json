@@ -37,6 +37,14 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::produto.produto"
+    },
+    "Texto_link_destaque": {
+      "type": "string",
+      "description": "Texto do link embaixo dos produtos em destaque do mega menu (ex.: \"Ver tudo\"). Vazio com link preenchido = \"Ver tudo\""
+    },
+    "Link_destaque": {
+      "type": "string",
+      "description": "Endereço do link embaixo dos produtos em destaque (ex.: /categoria). Vazio = sem link"
     }
   },
   "config": {}
